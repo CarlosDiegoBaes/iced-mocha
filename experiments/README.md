@@ -1,0 +1,7 @@
+# does it make nicer things?
+
+Compare vanilla Claude Code, reference-grounded Claude, Claude with creative generation tools, and iced mocha in full. Start with rough prompts in the same niche; use the same model and equivalent starting environments. Repeat each condition on different prompts and runs. Test complete products locally, normally on port 3000, in separate workspaces.
+
+Primary measures: blind human preference on comparable screenshots and journeys, quality relative to verified niche leaders, originality, product completeness, and technical correctness. Use the frozen rubric and raw test evidence. Randomize anonymized screenshot order; don't tell judges which condition produced a site. Report ties as no win. Record costs, tokens, and duration, but do not reward cheapness over quality. Let iced mocha use its full workflow in the initial comparison, then add budget-matched runs to isolate whether added resources explain improvements. Disclose capability differences and unavailable measurements.
+
+No results yet.

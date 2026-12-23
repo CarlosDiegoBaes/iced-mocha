@@ -1,0 +1,24 @@
+---
+name: a-big-decision
+description: Choose a design direction that earns its place.
+---
+# a-big-decision
+
+Read ORDER.md and NO-PAR.md. Analyze each verified product individually: identity, typography, hierarchy, composition, spacing, imagery, graphics, information architecture, interactions, motion, mobile behavior, functional depth, and weaknesses. Explain what makes it great using screenshot and interaction evidence. Study relevant human-designed work outside the niche too, with source URLs.
+
+Explore two distinct approaches:
+- Innovation: address a real unmet need or improve a known weak point through an original design.
+- Synthesis: select the strongest proven principles from references and combine them into a coherent, safe, solid original product. Do not reproduce exact interfaces.
+
+Create rendered visual prototypes of the main experience for both, using realistic content and actual layout. Prototypes may be disposable; no production application code. A fresh reviewer compares them against real references, names weaknesses with evidence, and challenges the tradeoff. Pick innovation, synthesis, or a deliberate hybrid based on user needs and visual quality, not ease of implementation. Reject generic layouts, visual filler, unnecessary cards, and meaningless decoration when they don't serve the product; no blanket bans.
+
+Write .mocha/A-BIG-DECISION.md explaining qualities per reference, alternatives, screenshots, chosen approach, rejected ideas, rationale, and design system. Write .mocha/BRIEF.md with audience, primary action, pages, features, real copy, scope, assumptions and art direction. Freeze .mocha/BAR.md before production: compare equivalent surfaces under the same conditions, using the median of three measured competitors or the following floor, whichever is stricter:
+- Mobile Lighthouse performance >=90; LCP <2.5s; CLS <0.1; SEO >=95.
+- Zero serious/critical axe violations; full keyboard use.
+- No exposed secrets; server validation where applicable; security headers; zero high/critical dependency issues.
+- All links, forms and error states work; zero console errors.
+- No broken layout at 375, 768 and 1440px.
+
+For unmeasured competitor checks retain the floor and disclose missing evidence. Distinguish not measured from not applicable. Define a visual rubric: identity/originality 20%, typography/hierarchy 15%, composition/spacing 15%, interaction/motion 10%, graphics/imagery 10%, consistency 10%, mobile 10%, information architecture 10%. Compare screenshots and equivalent journeys with cited evidence; subjective ratings are not objective technical metrics. No fabricated evidence or lowering targets later.
+
+Present BRIEF, BAR, and chosen direction for approval before production unless the user explicitly waived this gate.
