@@ -9,3 +9,7 @@ Separate judges compare anonymized screenshots and live task completion at equiv
 ## Judging protocol used
 
 See [Blind comparative judging](JUDGING.md) for the five-judge panel, fixed scoring, prewritten tasks and function checklist, blinding and limitations supplied while this experiment was running. The protocol documents the reported method; it is not retroactively changing the evaluation. Final results pending.
+
+## Final evidence
+
+The completed comparison is recorded in [03 — experimental architecture studio](03-architecture-studio.md), with the original report and screenshots. The preceding plan and protocol are preserved as written before results.

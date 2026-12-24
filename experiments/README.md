@@ -13,3 +13,5 @@ Primary measures: blind human preference on comparable screenshots and journeys,
 - [01 — coffee storefront (preliminary)](01-coffee-storefront.md): four blind Claude judges preferred iced mocha; technical audit tie, with functional and mobile defects. One run per condition, no measured competitors or independent in-workflow review.
 
 - [02 — goth eyeshadow storefront (preliminary)](02-goth-eyeshadow.md): vanilla won blind design judging 3–0; iced mocha won shopper usefulness and technical checks. Reported results; raw artifacts not supplied.
+
+- [03 — experimental architecture studio (preliminary)](03-architecture-studio.md): vanilla won design 3–0; iced mocha won usefulness 2–0 and most reported technical checks. Original comparison dashboard and 14 screenshots included; runnable builds and raw logs not supplied.
