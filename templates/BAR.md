@@ -30,7 +30,21 @@ List required pages and journeys; each must pass. Replace examples with niche-sp
 
 Test every discrete option at phone size; test boundaries and invalid values for continuous inputs. Exercise dependent combinations and record any not tested. Capture raw output, expected/actual values and screenshots. Include loading, empty, error and recovery states.
 
+## Triple shot — exceed expectations
+
+Freeze three distinct substantial outcomes beyond an ordinary interpretation of the original request. Include visual craft and a meaningful primary-user outcome; select the third from verified niche needs. A higher target for an existing feature counts; extra features alone do not. Use actual benchmark evidence where available; never invent baseline measurements. Aim for a 3× improvement only where the unit and comparable baseline make that meaningful. All three must pass independent review without breaking the existing requirements or exceeding explicit limits.
+
+| Outcome | Baseline expectation / measured reference | Stretch target | User benefit | Frozen acceptance method | Result / evidence |
+|---|---|---|---|---|---|
+| Visual craft | | | | | |
+| Primary journey | | | | | |
+| Niche-specific excellence | | | | | |
+
+Do not lower the stretch targets after freezing. Report failures or unmeasured outcomes as such, even when the basic product passes.
+
 ## Visual evaluation
+
+Target at least 9/10 on the existing weighted rubric, or the median of three independently rated comparable references if stricter. The scale and scoring anchors are unchanged; this is a stricter target, not permission to inflate ratings.
 
 Use the frozen design rubric in a-big-decision. Apply the [image gate](../tools/creative/IMAGE-GATE.md) independently: all visual slots inventoried; actual reference pixels, valid generation evidence and fresh review; main image candidates compared at native size and intended crop; each selected image at least 8/10 with no material defect. No code-drawn stand-ins for image-model assets. Run check_image_gate.py before production and at final evaluation. Image failure blocks a pass regardless of the weighted average. Record independent judges, equivalent screenshots, major gaps and rationale. Subjective ratings are not technical measurements.
 
