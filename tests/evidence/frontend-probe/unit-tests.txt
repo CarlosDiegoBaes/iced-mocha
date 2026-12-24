@@ -1,0 +1,13 @@
+test_conflicting_animation_libraries (test_frontend_tools.FrontendToolsTest.test_conflicting_animation_libraries) ... ok
+test_existing_motion_conflict (test_frontend_tools.FrontendToolsTest.test_existing_motion_conflict) ... ok
+test_installed_version_and_missing (test_frontend_tools.FrontendToolsTest.test_installed_version_and_missing) ... ok
+test_local_only (test_frontend_tools.FrontendToolsTest.test_local_only) ... ok
+test_magic_ui_component_is_reviewed_registry_item (test_frontend_tools.FrontendToolsTest.test_magic_ui_component_is_reviewed_registry_item) ... ok
+test_no_replacement_of_package_manager (test_frontend_tools.FrontendToolsTest.test_no_replacement_of_package_manager) ... ok
+test_plan_exact_allowlisted_packages (test_frontend_tools.FrontendToolsTest.test_plan_exact_allowlisted_packages) ... ok
+test_reject_unknown_or_unpinned (test_frontend_tools.FrontendToolsTest.test_reject_unknown_or_unpinned) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.002s
+
+OK

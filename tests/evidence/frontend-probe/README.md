@@ -1,0 +1,3 @@
+# frontend probe
+
+In an isolated npm test project, Node 24.24.0 / npm 11.21.3, the installer successfully downloaded p5 2.4.0, Three.js 0.188.0, GSAP 3.15.1 and Motion 15.0.3. All four installed versions verified through npm ls. These are the exact versions used in this probe, not universal pinned recommendations. npm audit returned zero vulnerabilities at the time of the probe. The eight new unit tests and all 22 combined framework tests passed. Magic UI's reviewed CLI plan was unit tested, not executed; no compatible React/shadcn product was needed. Browser smoke checks were not run because Chromium's executable is unavailable in this environment. Package availability does not verify creative interaction or comparative design quality. No experiment 03 results yet.

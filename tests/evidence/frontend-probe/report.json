@@ -1,0 +1,26 @@
+{
+  "package_check": {
+    "npm_ls_exit": 0,
+    "libraries": {
+      "p5": {
+        "installed": true,
+        "version": "2.4.0"
+      },
+      "three": {
+        "installed": true,
+        "version": "0.188.0"
+      },
+      "gsap": {
+        "installed": true,
+        "version": "3.15.1"
+      },
+      "motion": {
+        "installed": true,
+        "version": "15.0.3"
+      }
+    }
+  },
+  "browser_check": "not measured",
+  "status": "pass",
+  "note": "Package presence is not proof of working graphics. Browser smoke checks do not replace interaction, motion, accessibility or design review."
+}

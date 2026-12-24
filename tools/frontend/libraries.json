@@ -1,0 +1,7 @@
+{
+  "p5": {"package": "p5", "purpose": "creative coding, interactive canvas, generative typography and procedural visuals", "docs": "https://p5js.org/reference/"},
+  "three": {"package": "three", "purpose": "real-time 3D scenes and interactive glTF product models", "docs": "https://threejs.org/docs/"},
+  "gsap": {"package": "gsap", "purpose": "choreographed timelines and scroll-linked animation", "docs": "https://gsap.com/docs/v3/"},
+  "motion": {"package": "motion", "purpose": "UI transitions, gestures, layout and state animation", "docs": "https://motion.dev/docs/quick-start"},
+  "magic-ui": {"package": null, "purpose": "selective editable React components, not an application template", "docs": "https://magicui.design/docs/installation", "registry": "https://magicui.design/r/{name}.json"}
+}
