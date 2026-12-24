@@ -1,0 +1,25 @@
+{
+  "huggingface": {
+    "capabilities": ["text-to-image", "image-to-image", "text-to-video", "image-to-video"],
+    "adapter": "python",
+    "packages": ["huggingface_hub==1.2.3", "Pillow==12.1.1"],
+    "credential_env": "HF_TOKEN",
+    "docs": "https://huggingface.co/docs/huggingface_hub/en/package_reference/inference_client"
+  },
+  "blender": {
+    "capabilities": ["3d-render"],
+    "adapter": "blender-cli-or-bpy",
+    "packages": ["bpy==5.0.1"],
+    "python": "3.11",
+    "docs": "https://docs.blender.org/manual/en/latest/advanced/command_line/render.html"
+  },
+  "canva": {
+    "capabilities": ["image-generation", "image-editing", "design-export"],
+    "adapter": "native-mcp",
+    "docs": "https://www.canva.dev/docs/apps/mcp/tools/generate-image/"
+  },
+  "other-connected": {
+    "capabilities": [],
+    "adapter": "native-mcp"
+  }
+}

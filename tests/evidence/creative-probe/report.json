@@ -1,0 +1,28 @@
+{
+  "status": "pass",
+  "results": {
+    "blender": {
+      "status": "artifact verified",
+      "asset": "blender.png",
+      "width": 128,
+      "height": 128,
+      "bytes": 13428,
+      "sha256": "92377147f1d62c17609ac19452c1c3f12812079d8ac95ed92202f97a93ae4a6b"
+    },
+    "huggingface": {
+      "status": "not tested",
+      "reason": "SDK, credentials, reviewed model or spending/license approval missing"
+    },
+    "canva": {
+      "status": "not tested",
+      "reason": "Generate via active Canva connector and supply its exported PNG and job evidence."
+    }
+  },
+  "required": [
+    "blender"
+  ],
+  "verified_artifacts": [
+    "blender"
+  ],
+  "note": "Artifact integrity is not visual quality or proof of external provenance. Review actual outputs."
+}
