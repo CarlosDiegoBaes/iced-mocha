@@ -26,6 +26,10 @@ Use an actual verified model ID and provider, with a compatible task, checked mo
 
 All probe results live in timestamped `.mocha/creative/probes/` directories. A real Blender smoke-test image proves rendering works, not that a photo looks good. Verify image-model capabilities separately when the brief requires realism.
 
+## Image quality gate
+
+Follow [the image gate](IMAGE-GATE.md). Image models are the default for representational images; compare actual outputs from suitable available models, not just capabilities. The supplied evidence-checker blocks missing candidate/reference assets or invalid receipts; only independent visual judgment can approve quality. Run it before production and again before release.
+
 ## Generate
 
 ```sh

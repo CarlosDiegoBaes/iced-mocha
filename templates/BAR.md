@@ -32,7 +32,7 @@ Test every discrete option at phone size; test boundaries and invalid values for
 
 ## Visual evaluation
 
-Use the frozen design rubric in a-big-decision. Record independent judges, equivalent screenshots, major gaps and rationale. Subjective ratings are not technical measurements.
+Use the frozen design rubric in a-big-decision. Apply the [image gate](../tools/creative/IMAGE-GATE.md) independently: all visual slots inventoried; actual reference pixels, valid generation evidence and fresh review; main image candidates compared at native size and intended crop; each selected image at least 8/10 with no material defect. No code-drawn stand-ins for image-model assets. Run check_image_gate.py before production and at final evaluation. Image failure blocks a pass regardless of the weighted average. Record independent judges, equivalent screenshots, major gaps and rationale. Subjective ratings are not technical measurements.
 
 ## Disposition
 
