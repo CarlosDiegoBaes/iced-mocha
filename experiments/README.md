@@ -4,4 +4,6 @@ Compare vanilla Claude Code, reference-grounded Claude, Claude with creative gen
 
 Primary measures: blind human preference on comparable screenshots and journeys, quality relative to verified niche leaders, originality, product completeness, and technical correctness. Use the frozen rubric and raw test evidence. Randomize anonymized screenshot order; don't tell judges which condition produced a site. Report ties as no win. Record costs, tokens, and duration, but do not reward cheapness over quality. Let iced mocha use its full workflow in the initial comparison, then add budget-matched runs to isolate whether added resources explain improvements. Disclose capability differences and unavailable measurements.
 
-No results yet.
+## results
+
+- [01 — coffee storefront (preliminary)](01-coffee-storefront.md): four blind Claude judges preferred iced mocha; technical audit tie, with functional and mobile defects. One run per condition, no measured competitors or independent in-workflow review.

@@ -17,7 +17,10 @@ Write .mocha/A-BIG-DECISION.md explaining qualities per reference, alternatives,
 - Zero serious/critical axe violations; full keyboard use.
 - No exposed secrets; server validation where applicable; security headers; zero high/critical dependency issues.
 - All links, forms and error states work; zero console errors.
-- No broken layout at 375, 768 and 1440px.
+- No broken layout at 375, 768 and 1440px, including non-default interactive states, longest supported text and expanded controls.
+- All required niche-specific journeys and business pages pass their frozen functional acceptance cases. Verify the actual resulting state, not just a successful click or confirmation message.
+
+Use the [BAR template](../../../templates/BAR.md) for the functional and responsive test matrix. Reconcile the page inventory from ORDER.md with NO-PAR.md before freezing BRIEF.md. Add concrete cases for every agreed feature, input option and important state, including invalid inputs, boundaries and recovery. Use safe test fixtures, no real orders or destructive actions.
 
 For unmeasured competitor checks retain the floor and disclose missing evidence. Distinguish not measured from not applicable. Define a visual rubric: identity/originality 20%, typography/hierarchy 15%, composition/spacing 15%, interaction/motion 10%, graphics/imagery 10%, consistency 10%, mobile 10%, information architecture 10%. Compare screenshots and equivalent journeys with cited evidence; subjective ratings are not objective technical metrics. No fabricated evidence or lowering targets later.
 
