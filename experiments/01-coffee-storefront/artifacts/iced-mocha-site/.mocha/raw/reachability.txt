@@ -1,0 +1,5 @@
+2026-12-24, curl from the build shell, via agent proxy:
+onyxcoffeelab.com, squaremilecoffee.com, timwendelboe.no, coffeecollective.dk, www.heartroasters.com
+-> connect_rejected, HTTP 403 (this session's network settings don't allow this host)
+WebFetch (server-side text extraction) succeeded for the first four; failed (client_error) for
+timwendelboe.no/product/karinga/, coffeecollective.dk/products/kii and a home-barista.com thread.

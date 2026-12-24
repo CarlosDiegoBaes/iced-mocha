@@ -1,0 +1,4 @@
+/ performance:100 accessibility:100 best-practices:100 seo:100 LCP 0.8 s CLS 0.01 TBT 30 ms | fails: cache-insight,image-delivery-insight,network-dependency-tree-insight,render-blocking-insight
+/coffee performance:0 accessibility:100 best-practices:100 seo:100 LCP undefined CLS undefined TBT undefined | fails: 
+/coffee/hum performance:100 accessibility:100 best-practices:100 seo:100 LCP 1.8 s CLS 0.001 TBT 0 ms | fails: cache-insight,image-delivery-insight,network-dependency-tree-insight,render-blocking-insight
+/brew/pour-over performance:0 accessibility:100 best-practices:100 seo:100 LCP undefined CLS undefined TBT undefined | fails: 

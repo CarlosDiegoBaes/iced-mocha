@@ -1,0 +1,26 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> loudspoon@1.0.0 test
+> node --test
+
+✔ roasts Monday and Thursday, never the same day, skipping holidays (21.692689ms)
+✔ coffee is never called ready before it arrives (1.560088ms)
+✔ bag rejects bad lines (0.958879ms)
+✔ prices come from the server (0.247494ms)
+✔ checkout validation (0.494297ms)
+✔ html escapes (0.253914ms)
+✔ every internal link and asset resolves (225.140521ms)
+✔ buys a coffee without JavaScript (12.641469ms)
+✔ bag: change, remove, bad amount (3.302322ms)
+✔ rejects hostile requests (9.0237ms)
+✔ security headers on every kind of response (4.222803ms)
+✔ contact form (2.034155ms)
+✔ coffee page and its recipe agree (32.296999ms)
+ℹ tests 13
+ℹ suites 0
+ℹ pass 13
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 471.023305

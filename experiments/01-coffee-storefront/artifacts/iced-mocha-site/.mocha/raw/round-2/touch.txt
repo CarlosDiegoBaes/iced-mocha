@@ -1,0 +1,2 @@
+touch drag whistle->chime: ['chime', 0]
+swipe on empty table scrolls page: 250

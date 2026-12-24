@@ -1,0 +1,8 @@
+[{"slug": "hush", "name": "Hush", "loud": 1, "country": "Colombia, decaf", "tin": "#b9b7dc", "ink": "#24100c", "cup": "#26110a"},
+{"slug": "murmur", "name": "Murmur", "loud": 2, "country": "Peru", "tin": "#ead9b8", "ink": "#24100c", "cup": "#1f0d07"},
+{"slug": "chime", "name": "Chime", "loud": 3, "country": "Ethiopia", "tin": "#f6cf45", "ink": "#24100c", "cup": "#43200b"},
+{"slug": "hum", "name": "Hum", "loud": 4, "country": "Guatemala", "tin": "#cf8038", "ink": "#24100c", "cup": "#1c0b06"},
+{"slug": "whistle", "name": "Whistle", "loud": 5, "country": "Rwanda", "tin": "#f4a3b8", "ink": "#24100c", "cup": "#321509"},
+{"slug": "doorbell", "name": "Doorbell", "loud": 7, "country": "Kenya", "tin": "#7c1d48", "ink": "#ffffff", "cup": "#33100a"},
+{"slug": "brass", "name": "Brass", "loud": 8, "country": "Brazil, Sumatra", "tin": "#3d3a1f", "ink": "#ffffff", "cup": "#0c0403"},
+{"slug": "racket", "name": "Racket", "loud": 10, "country": "Ethiopia, natural", "tin": "#ee4a22", "ink": "#24100c", "cup": "#2a0d07"}]

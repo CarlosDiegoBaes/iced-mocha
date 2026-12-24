@@ -1,0 +1,17 @@
+kbd choose+add -> [True, 'doorbell', 1, True, 'Doorbell is in your bag. See bag']
+kbd empty checkout -> [True, True, '6 things need fixing', 'formerr']
+kbd order -> ['That’s ordered, Ana', '0']
+phone taps missed (of 56) -> []
+phone link to coffee page from answer -> 1
+phone order -> That’s ordered, Ana
+drag to racket -> ['racket', 'Racket']
+live total 1kg sub -> ['$59.94', True]
+html qty guard -> False
+timer -> ['270', ['0:28', 'Steep'], 'paused', True]
+timer end -> ['2:15', 'Drink']
+no JS -> ['Brass', 'http://localhost:3002/bag', 'Brass']
+200% zoom overflow -> []
+reduced motion spoon transition -> 0s
+320px overflow -> [['/brew/pour-over', 1]]
+overflow []
+console [[375, '/nope', 'error', 'Failed to load resource: the server responded with a status of 404 (Not Found)'], [768, '/nope', 'error', 'Failed to load resource: the server responded with a status of 404 (Not Found)'], [1440, '/nope', 'error', 'Failed to load resource: the server responded with a status of 404 (Not Found)']]

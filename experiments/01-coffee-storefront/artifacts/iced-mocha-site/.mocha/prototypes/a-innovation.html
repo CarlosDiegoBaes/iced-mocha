@@ -1,0 +1,10 @@
+<!doctype html><meta charset=utf8><meta name=viewport content="width=device-width"><title>A</title><script src=data.js></script><style>
+@font-face{font-family:any;src:url(anybody.woff2);font-weight:100 900;font-stretch:50% 150%}
+*{box-sizing:border-box;margin:0}body{font:430 17px/1.45 any;font-stretch:92%;background:#8fb3e8;color:#24100c}
+header{display:flex;justify-content:space-between;padding:22px 32px;font-weight:600}h1{font-size:9.6vw;line-height:.9;white-space:nowrap;padding:18px 32px 0;letter-spacing:-.01em}
+.t{position:relative;height:470px;margin:20px 60px 0}.b{position:absolute;width:128px;height:128px;border-radius:50%;translate:-50% -50%;background:radial-gradient(circle at 45% 40%,#4a2014,#1d0b07 62%,#fff 64%,#dfe6f2 76%,#fff 78%);box-shadow:14px 20px 26px #1c3a6e66}
+.b.on{outline:5px solid #24100c;outline-offset:7px}.b span{position:absolute;top:140px;left:50%;translate:-50%;font-size:22px;line-height:1}
+.r{display:grid;grid-template-columns:auto 1fr auto auto;gap:40px;align-items:center;padding:20px 32px;background:#24100c;color:#fff}.r b{font-size:60px;line-height:1}.r button{font:inherit;font-weight:650;background:#fff;border:0;padding:16px 24px}
+@media(max-width:700px){h1{white-space:normal;font-size:21vw;padding:0 16px}header{padding:14px 16px}.t{height:560px;margin:14px 0}.b{width:84px;height:84px}.b span{top:90px;font-size:17px}.r{grid-template-columns:1fr auto;gap:8px 16px;padding:14px 16px}.r b{font-size:38px}}
+</style><header><span>Loudspoon</span><span>Coffee &nbsp; Brew &nbsp; Bag 0</span></header><h1 id=h></h1><div class=t id=t></div><div class=r><b style="font-stretch:95%;font-weight:560">Whistle</b><span>Redcurrant, black tea, honey<br>Rwanda, washed. Good for filter.</span><span>$20.00</span><button>Add 250 g</button></div>
+<script>const m=innerWidth<700;h.innerHTML='How loud do you like it?'.split(' ').map((w,i)=>`<span style="${L(1+i*1.8)}">${w}</span>`).join(' ');t.innerHTML=C.map(c=>{let a=6+(c[1]-1)/9*88,b=12+c[2]*.74;return`<div class="b ${c[0]=='Whistle'?'on':''}" style="${m?`top:${a}%;left:${b}%`:`left:${a}%;top:${b}%`}"><span style="${L(c[1])}">${c[0]}</span></div>`}).join('')</script>

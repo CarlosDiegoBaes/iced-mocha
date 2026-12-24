@@ -1,0 +1,85 @@
+{
+  "vanilla": {
+    "headers": {
+      "Content-Security-Policy": "default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; frame-ancestors 'none'; form-action 'self'; base-uri 'none'",
+      "X-Content-Type-Options": "nosniff",
+      "Referrer-Policy": "same-origin"
+    },
+    "crawl": {
+      "paths": 30,
+      "failures": [],
+      "truncated": false
+    },
+    "404": 404,
+    "direct_5": {
+      "add_status": 200,
+      "update_status": null,
+      "invalid_checkout_status": 422,
+      "order_status": 200,
+      "expected_quantity": 5,
+      "actual_quantity": 5,
+      "receipt_path": "/order/5D450FB88D"
+    },
+    "change_5_without_update": {
+      "add_status": 200,
+      "update_status": null,
+      "invalid_checkout_status": 422,
+      "order_status": 200,
+      "expected_quantity": 5,
+      "actual_quantity": 1,
+      "receipt_path": "/order/18FED10DD1"
+    },
+    "change_5_with_update": {
+      "add_status": 200,
+      "update_status": 200,
+      "invalid_checkout_status": 422,
+      "order_status": 200,
+      "expected_quantity": 5,
+      "actual_quantity": 5,
+      "receipt_path": "/order/12CC0EAD9B"
+    }
+  },
+  "iced-mocha": {
+    "headers": {
+      "Content-Security-Policy": "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; form-action 'self'; base-uri 'none'; frame-ancestors 'none'",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "DENY",
+      "Referrer-Policy": "strict-origin-when-cross-origin",
+      "Permissions-Policy": "camera=(), microphone=(), geolocation=(), payment=()",
+      "Cross-Origin-Opener-Policy": "same-origin"
+    },
+    "crawl": {
+      "paths": 105,
+      "failures": [],
+      "truncated": false
+    },
+    "404": 404,
+    "direct_5": {
+      "add_status": 200,
+      "update_status": null,
+      "invalid_checkout_status": 422,
+      "order_status": 200,
+      "expected_quantity": 5,
+      "actual_quantity": 5,
+      "receipt_path": "/order/840ff27c-3b6d-4b8d-b325-1272b8e7b9f5"
+    },
+    "change_5_without_update": {
+      "add_status": 200,
+      "update_status": null,
+      "invalid_checkout_status": 422,
+      "order_status": 200,
+      "expected_quantity": 5,
+      "actual_quantity": 1,
+      "receipt_path": "/order/a19f2011-99ee-4bb1-8b48-78305e630e50"
+    },
+    "change_5_with_update": {
+      "add_status": 200,
+      "update_status": 200,
+      "invalid_checkout_status": 422,
+      "order_status": 200,
+      "expected_quantity": 5,
+      "actual_quantity": 5,
+      "receipt_path": "/order/87c251d8-b797-4296-8c63-6e0fb14bfb99"
+    }
+  }
+}

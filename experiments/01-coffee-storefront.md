@@ -39,3 +39,7 @@ Preflight independent agents and browser access; stop if unavailable. Verify rea
 ## Next experiment
 
 Proposed prompt: "Build an incident investigation platform for cybersecurity analysts." Compare vanilla Claude and iced mocha with the same model and prompt in separate clean workspaces, collect raw outputs and screenshots, and use blind judges. Test information architecture, interaction, functionality and technical health without relying on product photography. Record capability differences and costs; do not optimize for token savings. Repeat before claiming a consistent win. No results yet.
+
+## Independent archive recheck
+
+[Both submitted projects and new comparison](01-coffee-storefront/COMPARISON.md). The HTTP recheck found the same pending cart quantity weakness in both builds. Iced mocha's included tests passed 13/13; no new browser-based measurements were possible. The original reported design preference is unchanged.

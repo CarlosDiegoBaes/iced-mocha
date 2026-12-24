@@ -1,0 +1,872 @@
+[
+  {
+    "path": "iced-mocha-site/.claude/skills/a-big-decision/SKILL.md",
+    "bytes": 2783,
+    "git_blob_sha": "edbb1be210cb122ff0ee1e8656c111a654be1c53"
+  },
+  {
+    "path": "iced-mocha-site/.claude/skills/aftertaste/SKILL.md",
+    "bytes": 794,
+    "git_blob_sha": "7d1cc7a9ee2841e82cf53fe6e3489f2af71e32c1"
+  },
+  {
+    "path": "iced-mocha-site/.claude/skills/iced-mocha/SKILL.md",
+    "bytes": 1797,
+    "git_blob_sha": "c103f904f25d4a36cd81d51dc87747f44809b380"
+  },
+  {
+    "path": "iced-mocha-site/.claude/skills/no-par/SKILL.md",
+    "bytes": 1898,
+    "git_blob_sha": "55ed99642f432bde7743b46f905f735c3bf4f9d3"
+  },
+  {
+    "path": "iced-mocha-site/.claude/skills/taste-test/SKILL.md",
+    "bytes": 1850,
+    "git_blob_sha": "bfcbb5c90f2071e4e5e9f6cf736b2e1fde376b7c"
+  },
+  {
+    "path": "iced-mocha-site/.claude/skills/the-ingredients/SKILL.md",
+    "bytes": 1642,
+    "git_blob_sha": "645835374aa090384013187b46bb342220a76822"
+  },
+  {
+    "path": "iced-mocha-site/.claude/skills/the-order/SKILL.md",
+    "bytes": 704,
+    "git_blob_sha": "8e7d98998960c0a96ca595cf3a27dd1f7ef24060"
+  },
+  {
+    "path": "iced-mocha-site/.claude/skills/the-pour/SKILL.md",
+    "bytes": 1165,
+    "git_blob_sha": "57b1adf321f6df14f6c9aa27479d0f18933aa4fd"
+  },
+  {
+    "path": "iced-mocha-site/.gitignore",
+    "bytes": 19,
+    "git_blob_sha": "eb03e3e1e48673812727cc4d12be152d6a80fc33"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/A-BIG-DECISION.md",
+    "bytes": 3557,
+    "git_blob_sha": "d997c7e1b982a470a425cb68aecce9f709f8d016"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/AFTERTASTE.md",
+    "bytes": 1563,
+    "git_blob_sha": "e831823f9a9ff9fa1795b77f03c8de90f1421e3b"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/ASSETS.md",
+    "bytes": 4048,
+    "git_blob_sha": "134d5ed15b3d57a1462541ea64dd466e512fee0a"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/BAR.md",
+    "bytes": 878,
+    "git_blob_sha": "0178361951388f4429fda071eeae1b29033deb24"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/BRIEF.md",
+    "bytes": 1969,
+    "git_blob_sha": "e208b5ac229134ca9e6af11345bd1dfea894a8da"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/EVAL.md",
+    "bytes": 3608,
+    "git_blob_sha": "366c5bc61af8d39ecb8c89e46883c6e86d749fc5"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/NO-PAR.md",
+    "bytes": 4779,
+    "git_blob_sha": "769c36931b6420827da67fa112eab915b8ba7af2"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/ORDER.md",
+    "bytes": 1836,
+    "git_blob_sha": "db7eab21e6e6b200fb4ce151a3a0bc30fbb4702f"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/prototypes/a-innovation.html",
+    "bytes": 2162,
+    "git_blob_sha": "2a210899e190aeddbd95f60bde77fdda07f47814"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/prototypes/anybody.woff2",
+    "bytes": 56888,
+    "git_blob_sha": "90e44f77059669f0f4632af1eeaf7f6acd9d94d2"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/prototypes/b-synthesis.html",
+    "bytes": 1701,
+    "git_blob_sha": "2e56831e222869d2831f397e4c7a87628a956869"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/prototypes/data.js",
+    "bytes": 716,
+    "git_blob_sha": "50640275dbaa0505327a933e984ad9d38d7bdfb8"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/raw/reachability.txt",
+    "bytes": 436,
+    "git_blob_sha": "cb68c90e017809c5cdc22fd87ba7e662a4c4174a"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/raw/round-0/audit.json",
+    "bytes": 2613,
+    "git_blob_sha": "6ebf7a33a486fd228ed7487bef657804733c0535"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/raw/round-0/audit.txt",
+    "bytes": 1012,
+    "git_blob_sha": "fbb6a081945620983b39a626273bd5e4facab8a7"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/raw/round-0/bag-375.png",
+    "bytes": 418807,
+    "git_blob_sha": "c00444bc1457227c829261d50c17f8daffa5e06c"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/raw/round-0/checkout-375.png",
+    "bytes": 576369,
+    "git_blob_sha": "d0ecc0ac846f2d4865c52d06ba1d8001b0ea68e6"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/raw/round-0/drag-1440.png",
+    "bytes": 386584,
+    "git_blob_sha": "da4a83c93d2de79f97c8f46bb4119feda25ce5ae"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/raw/round-0/lh_.json.gz",
+    "bytes": 186460,
+    "git_blob_sha": "a7032f716f0b07b782c6cd93f4da02f557148bd3"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/raw/round-0/lh_brew_pour-over.json.gz",
+    "bytes": 102607,
+    "git_blob_sha": "806eca83d870174a7577a9f8c8f3bb81de614d87"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/raw/round-0/lh_coffee_hum.json.gz",
+    "bytes": 103641,
+    "git_blob_sha": "b885ff5d863e01c7b17992b82de418d6cd744bfe"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/raw/round-0/lh_coffee.json.gz",
+    "bytes": 113211,
+    "git_blob_sha": "6489312a2e9fce3a727bd0edd61cca0218cabd80"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/raw/round-0/order-1440.png",
+    "bytes": 455761,
+    "git_blob_sha": "05dad464609416c680ca3f8d3b282898f488b8d9"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/raw/round-0/order-375.png",
+    "bytes": 470422,
+    "git_blob_sha": "d841b87915f5c1fb8c36a6774caf25ae01312f23"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/raw/round-0/timer-1440.png",
+    "bytes": 606209,
+    "git_blob_sha": "4f8d59410e6e026aea0892a81306301599447327"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/raw/round-1/audit.json",
+    "bytes": 2593,
+    "git_blob_sha": "4c93dc53103be848dd1b521d9c9f39758f54b67a"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/raw/round-1/audit.txt",
+    "bytes": 999,
+    "git_blob_sha": "0ac389d60a111fb86de2d4f509bd5be99c5b34f1"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/raw/round-1/bag-375.png",
+    "bytes": 418807,
+    "git_blob_sha": "c00444bc1457227c829261d50c17f8daffa5e06c"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/raw/round-1/checkout-375.png",
+    "bytes": 576369,
+    "git_blob_sha": "d0ecc0ac846f2d4865c52d06ba1d8001b0ea68e6"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/raw/round-1/drag-1440.png",
+    "bytes": 390054,
+    "git_blob_sha": "6e672e23297e2a91d422d815833bb6470c88fc3e"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/raw/round-1/lh_.json.gz",
+    "bytes": 191275,
+    "git_blob_sha": "3b4c69c907e3adfe1510eaeeb8600dffd151b6e1"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/raw/round-1/lh_brew_pour-over.json.gz",
+    "bytes": 102330,
+    "git_blob_sha": "f59afd9dbe4cb3fc5545fb15abf8f0284373510e"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/raw/round-1/lh_coffee_hum.json.gz",
+    "bytes": 103593,
+    "git_blob_sha": "5c5d2346f3c117435f4d7586aa5a87d86c3a37d3"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/raw/round-1/lh_coffee.json.gz",
+    "bytes": 113441,
+    "git_blob_sha": "de64b5a3826fd248b38f408375796ef891f76c5f"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/raw/round-1/order-1440.png",
+    "bytes": 456225,
+    "git_blob_sha": "3751333e194fd62caab686b39257eb8f9ffb15a8"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/raw/round-1/order-375.png",
+    "bytes": 471972,
+    "git_blob_sha": "50741630c839d086ff465992f5f2aec86b777c6d"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/raw/round-1/timer-1440.png",
+    "bytes": 606209,
+    "git_blob_sha": "4f8d59410e6e026aea0892a81306301599447327"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/raw/round-2/audit.json",
+    "bytes": 2678,
+    "git_blob_sha": "cf7c46ba9d8d871ae0de942c3819433da0029a16"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/raw/round-2/audit.txt",
+    "bytes": 977,
+    "git_blob_sha": "c8684cf905bd9eec42ac08b65470768d8194199a"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/raw/round-2/bag-375.png",
+    "bytes": 418807,
+    "git_blob_sha": "c00444bc1457227c829261d50c17f8daffa5e06c"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/raw/round-2/checkout-375.png",
+    "bytes": 576369,
+    "git_blob_sha": "d0ecc0ac846f2d4865c52d06ba1d8001b0ea68e6"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/raw/round-2/cls-slow-after.txt",
+    "bytes": 819,
+    "git_blob_sha": "38d0efb0cfaffc5ac5ea2607e976f782c94e0941"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/raw/round-2/cls-slow-before.txt",
+    "bytes": 819,
+    "git_blob_sha": "c9ebde10b75c817bb981d687cc79d7cfde126013"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/raw/round-2/drag-1440.png",
+    "bytes": 389019,
+    "git_blob_sha": "1ccaff571d6470245c30e08b0ac91550822b8022"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/raw/round-2/lh_.json.gz",
+    "bytes": 191341,
+    "git_blob_sha": "4184ca3b3b83af420b5694ebc9a436b2a57f0fa1"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/raw/round-2/lh_brew_pour-over-failed-run.json.gz",
+    "bytes": 75654,
+    "git_blob_sha": "c7b157cc2fc9e99a699c5ae13d29522b0980d9aa"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/raw/round-2/lh_coffee_hum.json.gz",
+    "bytes": 103617,
+    "git_blob_sha": "923fa75f125345bca60a1662e30692f3c343c7a3"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/raw/round-2/lh_coffee-failed-run.json.gz",
+    "bytes": 87608,
+    "git_blob_sha": "84eb9ad766bf21119c09e8c2825e3f422c439b42"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/raw/round-2/lighthouse-first-attempt.txt",
+    "bytes": 648,
+    "git_blob_sha": "bf846f5768ba499be7f6cfb4ea207a44eb3f7a4d"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/raw/round-2/lighthouse.txt",
+    "bytes": 3773,
+    "git_blob_sha": "ef5b7a35a4cf9124882e2b9df61248be2c93b547"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/raw/round-2/order-1440.png",
+    "bytes": 456555,
+    "git_blob_sha": "d0a32369768115bd070d5699330b4433e2c81a64"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/raw/round-2/order-375.png",
+    "bytes": 471404,
+    "git_blob_sha": "e7a546b55700bd0e2ec2c96d4b9087543a104be3"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/raw/round-2/run1/lh_.json.gz",
+    "bytes": 192791,
+    "git_blob_sha": "a7a8290c1eeb8caa261454ec9775189c5f867bc1"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/raw/round-2/run1/lh_brew_pour-over.json.gz",
+    "bytes": 102461,
+    "git_blob_sha": "b69af63ef05fc82bbd70f86b31ccbccbf2add550"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/raw/round-2/run1/lh_coffee_hum.json.gz",
+    "bytes": 83002,
+    "git_blob_sha": "79dbe188118db2a684313306efcb0beaca6c9e86"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/raw/round-2/run1/lh_coffee.json.gz",
+    "bytes": 113396,
+    "git_blob_sha": "0f7c8169eb7cbe7c2d4d0938f37d2a80eaa0d7a6"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/raw/round-2/run2/lh_.json.gz",
+    "bytes": 192996,
+    "git_blob_sha": "4c756735a5eae3c8c85484d713b80dd213007432"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/raw/round-2/run2/lh_brew_pour-over.json.gz",
+    "bytes": 102527,
+    "git_blob_sha": "7a633cacaab3b9ef7466604cbd2dfde1917f0e32"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/raw/round-2/run2/lh_coffee_hum.json.gz",
+    "bytes": 83022,
+    "git_blob_sha": "8d04d491a2847dbde0f6da3b6ccc34f70a8eddfe"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/raw/round-2/run2/lh_coffee.json.gz",
+    "bytes": 87661,
+    "git_blob_sha": "95b0330cbc41ffb1ee4f27f544e4d8376b2d40e6"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/raw/round-2/run3/lh_.json.gz",
+    "bytes": 194407,
+    "git_blob_sha": "3baacad75a8fe61485160ee0e0d551511315ec38"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/raw/round-2/run3/lh_brew_pour-over.json.gz",
+    "bytes": 102484,
+    "git_blob_sha": "aaf30e10f4a79854c44d84aae4bc7f8f6647b6e2"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/raw/round-2/run3/lh_coffee_hum.json.gz",
+    "bytes": 103648,
+    "git_blob_sha": "3ab7604702545e99f34f3c3f7be37851f00a9a82"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/raw/round-2/run3/lh_coffee.json.gz",
+    "bytes": 113291,
+    "git_blob_sha": "1c270a50b85763c01e2f707f4a5d7cfd6c403363"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/raw/round-2/run4/lh_.json.gz",
+    "bytes": 192936,
+    "git_blob_sha": "5e87f1bd3ad41757d1b9fb42f595d72325a8b20d"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/raw/round-2/run4/lh_brew_pour-over.json.gz",
+    "bytes": 102521,
+    "git_blob_sha": "91907aa13dff1af70b9f472ceface2e8e6c6c90f"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/raw/round-2/run4/lh_coffee_hum.json.gz",
+    "bytes": 103919,
+    "git_blob_sha": "665611295c2db59e96f787c71b70d4c1996825e1"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/raw/round-2/run4/lh_coffee.json.gz",
+    "bytes": 113305,
+    "git_blob_sha": "4a7758d9609d4e0526f9a69c77698bd541d3c2b2"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/raw/round-2/run5/lh_.json.gz",
+    "bytes": 193007,
+    "git_blob_sha": "4a456c1d030c5f15351fbab0c458839d2c5e485a"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/raw/round-2/run5/lh_brew_pour-over.json.gz",
+    "bytes": 101639,
+    "git_blob_sha": "d667c8dedaed11d10ff7c57780bb7aa50f0ecefc"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/raw/round-2/run5/lh_coffee_hum.json.gz",
+    "bytes": 83035,
+    "git_blob_sha": "42645d5698e21e190c7f648461df1a64f3833128"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/raw/round-2/run5/lh_coffee.json.gz",
+    "bytes": 113246,
+    "git_blob_sha": "eee0f53a2e84aaf94a63611f14c479bd48ce998c"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/raw/round-2/security.txt",
+    "bytes": 756,
+    "git_blob_sha": "931368dc8e94cf9e05e43216f8dce5398ad4132a"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/raw/round-2/timer-1440.png",
+    "bytes": 606209,
+    "git_blob_sha": "4f8d59410e6e026aea0892a81306301599447327"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/raw/round-2/touch.txt",
+    "bytes": 79,
+    "git_blob_sha": "9722cedd3e05904598ceb30ded0b1ea3022396a2"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/raw/scripts/audit.py",
+    "bytes": 7645,
+    "git_blob_sha": "3ff72b90b2cd44e29267e94909343385163b79f0"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/raw/scripts/cls.py",
+    "bytes": 1073,
+    "git_blob_sha": "e3cff892fe5a139339cbb795da036fa4f9cfe0dd"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/raw/scripts/lh.sh",
+    "bytes": 786,
+    "git_blob_sha": "67f8893d99b69ba653756bbbece6720c68ecdf99"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/raw/scripts/touch.py",
+    "bytes": 1364,
+    "git_blob_sha": "d29a70e63f57890087fbb9c1607efde9215788bc"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/ROUNDS.md",
+    "bytes": 1927,
+    "git_blob_sha": "529241837133ec6a250f9a99fc0b8f1679ae9823"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/shots/coffee_hum-1440.png",
+    "bytes": 252860,
+    "git_blob_sha": "088ca9891e1ffaf54ef86fcd562d2f94f26859f2"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/shots/coffee-768.png",
+    "bytes": 195486,
+    "git_blob_sha": "1dc9f7b1f119047d2aa79356c94d06ebb9f8f104"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/shots/home-1440.png",
+    "bytes": 388148,
+    "git_blob_sha": "19e2622303240980e3b3a7f7caf4180d47cef8e1"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/shots/home-375.png",
+    "bytes": 152592,
+    "git_blob_sha": "675da3bb2c1eb824ae430bd31c6381f55c5b8393"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/shots/home-768.png",
+    "bytes": 270449,
+    "git_blob_sha": "02f8932aab04f784b6b67a8703d6b22a5ef0e6bc"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/shots/proto-a-innovation-1440.png",
+    "bytes": 317109,
+    "git_blob_sha": "cb4176425705ac97ba4b38de5789ab4bd332b862"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/shots/proto-a-innovation-375.png",
+    "bytes": 142457,
+    "git_blob_sha": "381774a9c8595dba5b2b34c561ce66968d4ef149"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/shots/proto-b-synthesis-1440.png",
+    "bytes": 100743,
+    "git_blob_sha": "5e852a4ff914d624ab1454dabc1ea648453cad2d"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/shots/proto-b-synthesis-375.png",
+    "bytes": 70017,
+    "git_blob_sha": "e031332c345732dce392380cccdd59ba9de9bd62"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/shots/protos.png",
+    "bytes": 595725,
+    "git_blob_sha": "493f735087b7c191f587baa68f7950fc9a7c2a31"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/shots/round-0-phone-sheet.png",
+    "bytes": 2223779,
+    "git_blob_sha": "2e1eb686273937f0e76736dbed1e1bfe69e5010a"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/shots/subscribe-375-full.png",
+    "bytes": 264649,
+    "git_blob_sha": "9c3cf7c8ac6e45496586ac8e9908c54f1e0de612"
+  },
+  {
+    "path": "iced-mocha-site/.mocha/shots/toast-375.png",
+    "bytes": 146620,
+    "git_blob_sha": "148dde15aa2ae9d3face01a069e32cac99bf70e0"
+  },
+  {
+    "path": "iced-mocha-site/assets-src/coffees.json",
+    "bytes": 1017,
+    "git_blob_sha": "a22f0e06c1fbf5d415530dbba6a6c58a608415d3"
+  },
+  {
+    "path": "iced-mocha-site/assets-src/export.py",
+    "bytes": 1457,
+    "git_blob_sha": "b68b3b0012f32bf326e049686838df5084a7e927"
+  },
+  {
+    "path": "iced-mocha-site/assets-src/labels.html",
+    "bytes": 501,
+    "git_blob_sha": "3f788c4f15b73a360c941bdac6971a1362429051"
+  },
+  {
+    "path": "iced-mocha-site/assets-src/labels.py",
+    "bytes": 1189,
+    "git_blob_sha": "186b0531d84bafd090e4d29806f9121a4cd46b05"
+  },
+  {
+    "path": "iced-mocha-site/assets-src/render_all.sh",
+    "bytes": 509,
+    "git_blob_sha": "9da27d23f8c76c62504ef4dfb35d7f2881409a97"
+  },
+  {
+    "path": "iced-mocha-site/assets-src/scene.py",
+    "bytes": 11882,
+    "git_blob_sha": "5c38294b61060eb9cb5447159dbae3d285f45927"
+  },
+  {
+    "path": "iced-mocha-site/package-lock.json",
+    "bytes": 232,
+    "git_blob_sha": "12d3ba98d35d336b6350e214e3ef670464a0bc09"
+  },
+  {
+    "path": "iced-mocha-site/package.json",
+    "bytes": 185,
+    "git_blob_sha": "fbb642060ca84091f9bfd2533e0a714f3dc9f0ed"
+  },
+  {
+    "path": "iced-mocha-site/public/app.css",
+    "bytes": 23587,
+    "git_blob_sha": "ffb385b903e4cf9e4c6712d95bd3da33650e2bbf"
+  },
+  {
+    "path": "iced-mocha-site/public/app.js",
+    "bytes": 5609,
+    "git_blob_sha": "9a59fc1e1d3a6dc81f85e79363fe1760033ea40e"
+  },
+  {
+    "path": "iced-mocha-site/public/favicon.svg",
+    "bytes": 202,
+    "git_blob_sha": "b2d68e70afe248ccf8b1edbcd7094e6e93294a8c"
+  },
+  {
+    "path": "iced-mocha-site/public/fonts/anybody.woff2",
+    "bytes": 56888,
+    "git_blob_sha": "90e44f77059669f0f4632af1eeaf7f6acd9d94d2"
+  },
+  {
+    "path": "iced-mocha-site/public/fonts/hanken.woff2",
+    "bytes": 34704,
+    "git_blob_sha": "518e2c462e3289783b1060504df962504bdb5407"
+  },
+  {
+    "path": "iced-mocha-site/public/fonts/OFL.txt",
+    "bytes": 9041,
+    "git_blob_sha": "bb06b863df75cfe65e5ab062cdd9e13f6a437570"
+  },
+  {
+    "path": "iced-mocha-site/public/img/beans-s.webp",
+    "bytes": 26862,
+    "git_blob_sha": "1d15da0143b1fadc88ab4c6b4e4b43dd199d1a5d"
+  },
+  {
+    "path": "iced-mocha-site/public/img/beans.webp",
+    "bytes": 65010,
+    "git_blob_sha": "f5b5f103d53931fa83aacc13452a21cd0842914d"
+  },
+  {
+    "path": "iced-mocha-site/public/img/bowl-brass-s.webp",
+    "bytes": 8924,
+    "git_blob_sha": "b85c4cf320b564657726cfa2a40100d3e54e5fb7"
+  },
+  {
+    "path": "iced-mocha-site/public/img/bowl-brass.webp",
+    "bytes": 17276,
+    "git_blob_sha": "d26a6b56f6a1a77dda846dbca40299b5c729f810"
+  },
+  {
+    "path": "iced-mocha-site/public/img/bowl-chime-s.webp",
+    "bytes": 8806,
+    "git_blob_sha": "a694e4a8c05602ed2cb18c23defbb784d12e7313"
+  },
+  {
+    "path": "iced-mocha-site/public/img/bowl-chime.webp",
+    "bytes": 17380,
+    "git_blob_sha": "e3ae220a809f6404f00ff1f705d63dc260dd3a9e"
+  },
+  {
+    "path": "iced-mocha-site/public/img/bowl-doorbell-s.webp",
+    "bytes": 8978,
+    "git_blob_sha": "a706f935f91215337cb41e68cb5b4f612272b220"
+  },
+  {
+    "path": "iced-mocha-site/public/img/bowl-doorbell.webp",
+    "bytes": 17536,
+    "git_blob_sha": "015acbc157e11e19523348022a7ec0a7537719d0"
+  },
+  {
+    "path": "iced-mocha-site/public/img/bowl-hum-s.webp",
+    "bytes": 8878,
+    "git_blob_sha": "36ead686ab112067b016b8d5f8640a8c28462ef8"
+  },
+  {
+    "path": "iced-mocha-site/public/img/bowl-hum.webp",
+    "bytes": 17578,
+    "git_blob_sha": "e194af01e1ab534a7a6802c2bd409ec6aad56e44"
+  },
+  {
+    "path": "iced-mocha-site/public/img/bowl-hush-s.webp",
+    "bytes": 8914,
+    "git_blob_sha": "9a75ef9020a58197446e4a592db02e1f3ffa77c1"
+  },
+  {
+    "path": "iced-mocha-site/public/img/bowl-hush.webp",
+    "bytes": 17582,
+    "git_blob_sha": "fbb8673381f0c8d990b55c83429f28b13731de3d"
+  },
+  {
+    "path": "iced-mocha-site/public/img/bowl-murmur-s.webp",
+    "bytes": 8972,
+    "git_blob_sha": "f64b7e0f317c70f7f85493575ab8ffa02c2af1d2"
+  },
+  {
+    "path": "iced-mocha-site/public/img/bowl-murmur.webp",
+    "bytes": 17732,
+    "git_blob_sha": "be88ac1aa16873d74357fcb4a808d203eccea4b9"
+  },
+  {
+    "path": "iced-mocha-site/public/img/bowl-racket-s.webp",
+    "bytes": 8910,
+    "git_blob_sha": "bcf0dca918994ee458861461981e72e2be4c8954"
+  },
+  {
+    "path": "iced-mocha-site/public/img/bowl-racket.webp",
+    "bytes": 17354,
+    "git_blob_sha": "7f6089380e7edbf1846297c4734476ced8abc752"
+  },
+  {
+    "path": "iced-mocha-site/public/img/bowl-whistle-s.webp",
+    "bytes": 8954,
+    "git_blob_sha": "3e59c7ad2bdcf19c9b530575f671053f7be94ca2"
+  },
+  {
+    "path": "iced-mocha-site/public/img/bowl-whistle.webp",
+    "bytes": 17502,
+    "git_blob_sha": "66bb267d83e30ee2951dabf7974863b306ee2b35"
+  },
+  {
+    "path": "iced-mocha-site/public/img/pile-s.webp",
+    "bytes": 67498,
+    "git_blob_sha": "759903edd664bc05ca4da069dc4203d15b90b358"
+  },
+  {
+    "path": "iced-mocha-site/public/img/pile.webp",
+    "bytes": 169210,
+    "git_blob_sha": "c523a2df0c75a95110d610b359908753c5950939"
+  },
+  {
+    "path": "iced-mocha-site/public/img/spoon.webp",
+    "bytes": 32666,
+    "git_blob_sha": "c882b48dd04c9c1d26edff4aead1f1209efc41c8"
+  },
+  {
+    "path": "iced-mocha-site/public/img/tin-brass-s.webp",
+    "bytes": 18530,
+    "git_blob_sha": "25e99ce493f30f61750c4d27b4d5e6bae268d612"
+  },
+  {
+    "path": "iced-mocha-site/public/img/tin-brass.webp",
+    "bytes": 46946,
+    "git_blob_sha": "2a0e82fc7b5057b58b49bb3306e4216af36a7793"
+  },
+  {
+    "path": "iced-mocha-site/public/img/tin-chime-s.webp",
+    "bytes": 17926,
+    "git_blob_sha": "118bd54d5f00d1112f85a34f23ffdd884320edf5"
+  },
+  {
+    "path": "iced-mocha-site/public/img/tin-chime.webp",
+    "bytes": 41324,
+    "git_blob_sha": "e8a7165e666490fc2bf4f92d6a05f1a887273440"
+  },
+  {
+    "path": "iced-mocha-site/public/img/tin-doorbell-s.webp",
+    "bytes": 18788,
+    "git_blob_sha": "7075f24a66ad48d9ae8353c142d4236e0c2436af"
+  },
+  {
+    "path": "iced-mocha-site/public/img/tin-doorbell.webp",
+    "bytes": 47102,
+    "git_blob_sha": "a8ee5b17b115e04dde240fd9c1bb7f181af5db75"
+  },
+  {
+    "path": "iced-mocha-site/public/img/tin-hum-s.webp",
+    "bytes": 18230,
+    "git_blob_sha": "8707b349755aeedfd95608a09cfac7df15987685"
+  },
+  {
+    "path": "iced-mocha-site/public/img/tin-hum.webp",
+    "bytes": 46110,
+    "git_blob_sha": "37217b91e741293daac59d43edba1ec2eb349807"
+  },
+  {
+    "path": "iced-mocha-site/public/img/tin-hush-s.webp",
+    "bytes": 15366,
+    "git_blob_sha": "c93f3e298c86bffdc10145980ab73ff8ace24661"
+  },
+  {
+    "path": "iced-mocha-site/public/img/tin-hush.webp",
+    "bytes": 35834,
+    "git_blob_sha": "5b4941a6a77678d603a4ebb57a234948a23d38aa"
+  },
+  {
+    "path": "iced-mocha-site/public/img/tin-murmur-s.webp",
+    "bytes": 16630,
+    "git_blob_sha": "bb255edda591d85dcde7502f4840deb3ac2e0329"
+  },
+  {
+    "path": "iced-mocha-site/public/img/tin-murmur.webp",
+    "bytes": 37964,
+    "git_blob_sha": "2a92690ce9f7583f176c06ce597b0382174052b6"
+  },
+  {
+    "path": "iced-mocha-site/public/img/tin-racket-s.webp",
+    "bytes": 18250,
+    "git_blob_sha": "df21e4a48dd86de3533401a2ea28f72e493c3d76"
+  },
+  {
+    "path": "iced-mocha-site/public/img/tin-racket.webp",
+    "bytes": 46760,
+    "git_blob_sha": "b470025168268a95e052fb7ac6f3e7fa0fd6406a"
+  },
+  {
+    "path": "iced-mocha-site/public/img/tin-whistle-s.webp",
+    "bytes": 16352,
+    "git_blob_sha": "42a2dc608c8aac71535bc3a7099e2397d46825ff"
+  },
+  {
+    "path": "iced-mocha-site/public/img/tin-whistle.webp",
+    "bytes": 37354,
+    "git_blob_sha": "b91decbe98758a6308708eaab7d429d731a0ef26"
+  },
+  {
+    "path": "iced-mocha-site/README.md",
+    "bytes": 1285,
+    "git_blob_sha": "552c656c2e49e089871ab48c8efc186dd3ab401e"
+  },
+  {
+    "path": "iced-mocha-site/server/data.js",
+    "bytes": 8400,
+    "git_blob_sha": "27d2c6d07ccea56448604e9136b34e9e08215295"
+  },
+  {
+    "path": "iced-mocha-site/server/index.js",
+    "bytes": 8172,
+    "git_blob_sha": "9a475977c436fb40ecd55f17408516be56a96f1c"
+  },
+  {
+    "path": "iced-mocha-site/server/lib.js",
+    "bytes": 6080,
+    "git_blob_sha": "8c899526e51092e64f68a38e6114c8c17dbcf72a"
+  },
+  {
+    "path": "iced-mocha-site/server/views.js",
+    "bytes": 32818,
+    "git_blob_sha": "07a095bac0bec78bd8888f413bb8f1067a39e184"
+  },
+  {
+    "path": "iced-mocha-site/test/app.test.js",
+    "bytes": 6412,
+    "git_blob_sha": "78555a0904dd36568f80cded6e939e19a6f55dd7"
+  },
+  {
+    "path": "vanilla-site/.gitignore",
+    "bytes": 18,
+    "git_blob_sha": "15de3902b123a8d988f019357b4c0060efffe5c1"
+  },
+  {
+    "path": "vanilla-site/lib/brew.js",
+    "bytes": 3511,
+    "git_blob_sha": "264fff297e95627d29c9f4516a2bef802f3504ee"
+  },
+  {
+    "path": "vanilla-site/lib/coffees.js",
+    "bytes": 7108,
+    "git_blob_sha": "586156446482901c3d138c442df9ef91b9e62c3d"
+  },
+  {
+    "path": "vanilla-site/lib/pages.js",
+    "bytes": 29619,
+    "git_blob_sha": "59a2053482ffb995dc7c5d8a8ec5701240e977cf"
+  },
+  {
+    "path": "vanilla-site/lib/time.js",
+    "bytes": 2162,
+    "git_blob_sha": "bdc1d48b42fd3bf79150e74e559d95813207f73c"
+  },
+  {
+    "path": "vanilla-site/package-lock.json",
+    "bytes": 238,
+    "git_blob_sha": "2dd5d6a7f59e5c578494a05fce351f68b86d0e35"
+  },
+  {
+    "path": "vanilla-site/package.json",
+    "bytes": 283,
+    "git_blob_sha": "0181ee3b7d2aaedfafcb6fdc38e06764a2ec4ee0"
+  },
+  {
+    "path": "vanilla-site/public/band.js",
+    "bytes": 4285,
+    "git_blob_sha": "fdfb6ccd65db10cc1d6115d6c63772cddea2d4f6"
+  },
+  {
+    "path": "vanilla-site/public/favicon.svg",
+    "bytes": 284,
+    "git_blob_sha": "4956934bed6ae0e1713d4e942528722fd4f409ff"
+  },
+  {
+    "path": "vanilla-site/public/fonts/anek-latin.woff2",
+    "bytes": 103760,
+    "git_blob_sha": "5b94dddd01af9f946348c28cbaaffb28fc61c22a"
+  },
+  {
+    "path": "vanilla-site/public/fonts/LICENSE.txt",
+    "bytes": 4375,
+    "git_blob_sha": "894425774da3ad5548ef91fb9d8ee5a341b26224"
+  },
+  {
+    "path": "vanilla-site/public/site.js",
+    "bytes": 4875,
+    "git_blob_sha": "9a1862df497293f3ca9cf95f529f1407bad2d39d"
+  },
+  {
+    "path": "vanilla-site/public/style.css",
+    "bytes": 18425,
+    "git_blob_sha": "90a7c9a6d0e2968afee3d73ecfd49e225097f55d"
+  },
+  {
+    "path": "vanilla-site/README.md",
+    "bytes": 1689,
+    "git_blob_sha": "f4a2336f275335432d1d9b977e4f13d04a148a62"
+  },
+  {
+    "path": "vanilla-site/server.js",
+    "bytes": 9128,
+    "git_blob_sha": "2891f239d7b8ae33e2e485b6fa397ffab01e2146"
+  }
+]

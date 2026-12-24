@@ -1,0 +1,134 @@
+{
+ "axe": {
+  "375 /": [],
+  "375 /coffee": [],
+  "375 /coffee?brew=espresso&taste=fruit": [],
+  "375 /coffee/hush": [],
+  "375 /coffee/brass": [],
+  "375 /coffee/racket": [],
+  "375 /subscribe": [],
+  "375 /brew": [],
+  "375 /brew/pour-over": [],
+  "375 /brew/espresso": [],
+  "375 /roastery": [],
+  "375 /delivery": [],
+  "375 /contact": [],
+  "375 /contact?sent=1": [],
+  "375 /bag": [],
+  "375 /checkout": [],
+  "375 /nope": [],
+  "768 /": [],
+  "768 /coffee": [],
+  "768 /coffee?brew=espresso&taste=fruit": [],
+  "768 /coffee/hush": [],
+  "768 /coffee/brass": [],
+  "768 /coffee/racket": [],
+  "768 /subscribe": [],
+  "768 /brew": [],
+  "768 /brew/pour-over": [],
+  "768 /brew/espresso": [],
+  "768 /roastery": [],
+  "768 /delivery": [],
+  "768 /contact": [],
+  "768 /contact?sent=1": [],
+  "768 /bag": [],
+  "768 /checkout": [],
+  "768 /nope": [],
+  "1440 /": [],
+  "1440 /coffee": [],
+  "1440 /coffee?brew=espresso&taste=fruit": [],
+  "1440 /coffee/hush": [],
+  "1440 /coffee/brass": [],
+  "1440 /coffee/racket": [],
+  "1440 /subscribe": [],
+  "1440 /brew": [],
+  "1440 /brew/pour-over": [],
+  "1440 /brew/espresso": [],
+  "1440 /roastery": [],
+  "1440 /delivery": [],
+  "1440 /contact": [],
+  "1440 /contact?sent=1": [],
+  "1440 /bag": [],
+  "1440 /checkout": [],
+  "1440 /nope": []
+ },
+ "console": [
+  [
+   375,
+   "/nope",
+   "error",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ],
+  [
+   768,
+   "/nope",
+   "error",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ],
+  [
+   1440,
+   "/nope",
+   "error",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ ],
+ "overflow": [],
+ "journeys": {
+  "kbd choose+add": [
+   true,
+   "doorbell",
+   1,
+   true,
+   "Doorbell is in your bag. See bag"
+  ],
+  "kbd empty checkout": [
+   true,
+   true,
+   "6 things need fixing",
+   "formerr"
+  ],
+  "kbd order": [
+   "That\u2019s ordered, Ana",
+   "0"
+  ],
+  "phone taps missed (of 56)": [],
+  "phone link to coffee page from answer": 1,
+  "phone order": "That\u2019s ordered, Ana",
+  "drag to racket": [
+   "racket",
+   "Racket"
+  ],
+  "live total 1kg sub": [
+   "$59.94",
+   true
+  ],
+  "html qty guard": false,
+  "timer": [
+   "270",
+   [
+    "0:28",
+    "Steep"
+   ],
+   "paused",
+   true
+  ],
+  "timer end": [
+   "2:15",
+   "Drink"
+  ],
+  "no JS": [
+   "Brass",
+   "http://localhost:3002/bag",
+   "Brass"
+  ],
+  "200% zoom overflow": [],
+  "reduced motion spoon transition": "0s",
+  "320px overflow": [
+   [
+    "/brew/pour-over",
+    1
+   ]
+  ]
+ },
+ "small_targets": {}
+}
